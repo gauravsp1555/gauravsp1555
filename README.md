@@ -4,7 +4,7 @@
 <img width="100%" alt="Banner Image" src="https://github.com/user-attachments/assets/c6251088-1d07-40a9-ac24-ca657453f177" />
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Pune,+India;Application+Intern+%40TechTech;Full+Stack+Engineer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Pune,+India;Application+Intern+%40TechTech;Full+Stack+Engineer;AI%2FML+Enthusiast" alt="Typing SVG" />
 <br>
 
 <a href="https://github.com/gauravsp1555">
@@ -26,11 +26,11 @@
 
 Hi, I’m **Gaurav Sapkar**, a Computer Engineering student and Application Intern at **TechTech** in Pune, India.
 
-I’m developing my skills in full-stack software development and enjoy working on applications that solve practical problems. In my internship, I assist with application development and bug fixes, while learning how software teams build and improve products.
+I’m developing my skills in full-stack software development and enjoy working on applications that solve practical problems. In my internship, I assist with application development and bug fixes, while contributing to web and data-driven solutions.
 
-I have also gained experience with AI/ML and data science through my work with **SURE Trust**, including exposure to deep learning and natural language processing. I’m interested in combining application development with data-driven and AI-powered features.
+I have also gained experience with AI/ML and data science through my work with **SURE Trust**, including exposure to deep learning and natural language processing. I’m interested in combining application development with intelligent technologies.
 
-My current learning interests include generative AI, local language models, edge AI, and data analytics. I’m always looking for opportunities to learn, contribute to meaningful projects, and grow as a developer.
+My current learning interests include generative AI, local language models, edge AI, and data analytics. I’m always looking for opportunities to learn, contribute to meaningful projects, and grow as an engineer.
 
 ---
 ## 🛠 Tech Stack
@@ -63,7 +63,7 @@ A complete web application for managing PG accommodations, residents, rooms, ren
 ## 💼 Experience
 
 ### 🏢 TechTech (https://www.techtech.in/#work)
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=58A6FF&vCenter=true&width=400&lines=Application+Intern;Software+Development;Data-Driven+Solutions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=58A6FF&vCenter=true&width=400&lines=Application+Intern;Software+Development;Data-Driven+Solutions" alt="TechTech Role" />
 
 **Timeline:** *June 2026 – Present*  
 - 🚀 Contributing to software development by assisting the team in building applications and resolving bugs.
@@ -71,7 +71,7 @@ A complete web application for managing PG accommodations, residents, rooms, ren
 - 💡 Passionate about creating intelligent, scalable, and user-focused applications.
 ---
 ### 🏢 SURE Trust Organization (https://www.suretrustforruralyouth.com/)
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=39FF14&vCenter=true&width=400&lines=AI%2FML+Artificial_Intelligence;and+Machine_learning" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=39FF14&vCenter=true&width=400&lines=AI%2FML+Artificial_Intelligence;and+Machine_learning" alt="SURE Trust Role" />
 
 **Timeline:** *Nov 2025 – Feb 2026*  
 - 🤖 Worked on applied machine learning and data science tasks.
@@ -91,7 +91,7 @@ A complete web application for managing PG accommodations, residents, rooms, ren
 </p>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gauravsp1555&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&include_all_commits=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gauravsp1555&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&count_private=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauravsp1555&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e" />
   <br><br>
   <img src="https://streak-stats.demolab.com?user=gauravsp1555&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3" />
@@ -110,7 +110,7 @@ A complete web application for managing PG accommodations, residents, rooms, ren
   <a href="mailto:gauravsapkar75@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="45" />
   </a>&nbsp;&nbsp;
-  
+
   <!-- LinkedIn (Replace YOUR_LINKEDIN_USERNAME with your actual id) -->
   <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="45" />
@@ -120,7 +120,7 @@ A complete web application for managing PG accommodations, residents, rooms, ren
   <a href="https://twitter.com/YOUR_TWITTER_USERNAME">
     <img src="https://skillicons.dev/icons?i=twitter" alt="Twitter" height="45" />
   </a>&nbsp;&nbsp;
-  
+
   <!-- GitHub -->
   <a href="https://github.com/gauravsp1555">
     <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="45" />
