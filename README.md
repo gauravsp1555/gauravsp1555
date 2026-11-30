@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner Image -->
-<img width="100%" alt="Banner Image" src="https://github.com/user-attachments/assets/c6251088-1d07-40a9-ac24-ca657453f177" />
+<img width="100%" alt="Code &amp; Create — Dream Big, Build Bigger" src="https://github.com/user-attachments/assets/a3c51896-4112-4d61-8fde-96f2fe751bf8" />
 <br><br>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Pune,+India;Application+Intern+%40TechTech;Full+Stack+Engineer;AI%2FML+Enthusiast" alt="Typing SVG" />
