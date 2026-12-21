@@ -1,7 +1,8 @@
 <div align="center">
 
 <!-- Banner Image -->
-<img width="100%" alt="Code &amp; Create — Dream Big, Build Bigger" src="https://github.com/user-attachments/assets/a3c51896-4112-4d61-8fde-96f2fe751bf8" />
+<img width="2172" height="724" alt="Navy Full Stack Developer Banner" src="https://github.com/user-attachments/assets/1fcf35fc-fd8f-44f6-b5bd-d7e0808542bb" />
+
 <br><br>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Pune,+India;Application+Intern+%40TechTech;Full+Stack+Engineer;AI%2FML+Enthusiast" alt="Typing SVG" />
